@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>News Article - YERO NEWS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1><span>YERO</span> NEWS</h1>
+    <p>INFORM • EDUCATE • INSPIRE</p>
+</header>
+
+<nav>
+    <a href="index.html" class="back-button">← Back to Home</a>
+ <button onclick="navigator.share({title: document.title, url: window.location.href})">
+    Share Article
+</button> 
+    <a href="politics.html">Politics</a>
+    <a href="sports.html">Sports</a>
+    <a href="education.html">Education</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<main class="article-page">
+    <h2>Welcome to YERO NEWS: Your Source for Trusted Information</h2>
+
+    <p><strong>By YERO NEWS</strong> | December 25, 2026</p>
+  <p>
+Welcome to YERO NEWS, an independent digital news platform
+committed to informing, educating and inspiring people.
+Our goal is to deliver accurate, responsible and timely
+information from Sierra Leone, Africa and around the world.
+</p>
+<img src="https://placehold.co/900x450/102542/ffffff?text=YERO+NEWS"
+     alt="YERO NEWS featured image"
+     style="width:100%; border-radius:10px; margin-top:15px;">
+    <a href="index.html">Back to Home</a>
+</main>
+<h3>About Our News Platform</h3>
+
+<p>
+YERO NEWS aims to bring readers important stories about
+politics, sports, education, business and international affairs.
+</p>
+
+<p>
+We believe that information is powerful. Through responsible
+journalism, we want to promote knowledge, leadership,
+innovation and development.
+</p>
+
+<h3>Our Commitment</h3>
+
+<p>
+We are committed to accuracy, fairness and integrity.
+Our readers deserve information they can trust.
+</p>
+<footer>
+    <h3>YERO NEWS</h3>
+    <p>INFORM • EDUCATE • INSPIRE</p>
+    <p>© 2026 YERO NEWS. All Rights Reserved.</p>
+</footer>
+<script>
+function searchNews() {
+    let input = document.querySelector(".search-box input").value.toLowerCase().trim();
+    let articles = document.querySelectorAll(".news-card");
+
+    articles.forEach(function(article) {
+        let text = article.innerText.toLowerCase();
+
+        if (input === "" || text.includes(input)) {
+            article.style.display = "block";
+        } else {
+            article.style.display = "none";
+        }
+    });
+}
+</script>
+</body>
+</html>
