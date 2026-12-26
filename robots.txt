@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yeronewsmedia.github.io/yeronews.github.io/sitemap.xml
