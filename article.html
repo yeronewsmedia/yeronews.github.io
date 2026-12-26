@@ -37,13 +37,13 @@ Share on WhatsApp
     <article>
         <p>YERO NEWS | LATEST STORIES</p>
 
-        <h2>Welcome to YERO NEWS: Your Voice for News and Development</h2>
+        <h2 id="article-title">Your Article Headline Goes Here</h2>
 
-        <p>By YERO NEWS Editorial Team | December 26, 2026</p>
+        <p id="article-date">By YERO NEWS Editorial Team | December 26, 2026</p>
 
-        <img src="" alt="News photograph">
+        <img id="article-image" src="" alt="News photograph">
 
-        <p>
+        <p id="article-content">
 YERO NEWS is an independent digital news platform committed
 to informing, educating and empowering communities.
 
@@ -52,7 +52,7 @@ and development.
 
 Our goal is to provide meaningful information and promote
 knowledge, responsible journalism and positive change.
-</p>
+</>
 
         <p>
             YERO NEWS — Inform. Educate. Empower.
@@ -65,6 +65,32 @@ knowledge, responsible journalism and positive change.
 <footer>
     <p>© 2026 YERO NEWS. All Rights Reserved.</p>
 </footer>
+<script>
+const params = new URLSearchParams(window.location.search);
 
+const title = params.get("title");
+const date = params.get("date");
+const content = params.get("content");
+const image = params.get("image");
+
+if (title) {
+    document.getElementById("article-title").textContent = title;
+}
+
+if (date) {
+    document.getElementById("article-date").textContent =
+        "By YERO NEWS Editorial Team | " + date;
+}
+
+if (content) {
+    document.getElementById("article-content").textContent = content;
+}
+
+if (image) {
+    document.getElementById("article-image").src = image;
+} else {
+    document.getElementById("article-image").style.display = "none";
+}
+</script>
 </body>
 </html>
