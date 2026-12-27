@@ -301,3 +301,23 @@ article img {
     margin: 20px auto;
     border-radius: 10px;
 }
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+}
+
+main {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 12px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
