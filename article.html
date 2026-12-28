@@ -36,7 +36,7 @@ Share on WhatsApp
 <main>
     <article>
         <p>YERO NEWS | LATEST STORIES</p>
-
+        <p id="article-category"></p>
         <h2 id="article-title">Your Article Headline Goes Here</h2>
 
         <p id="article-date">By YERO NEWS Editorial Team | December 26, 2026</p>
@@ -65,9 +65,11 @@ knowledge, responsible journalism and positive change.
 <footer>
     <p>© 2026 YERO NEWS. All Rights Reserved.</p>
 </footer>
+
 <script>
 const params = new URLSearchParams(window.location.search);
 
+const category = params.get("category");
 const title = params.get("title");
 const date = params.get("date");
 const content = params.get("content");
@@ -82,6 +84,10 @@ if (date) {
         "By YERO NEWS Editorial Team | " + date;
 }
 
+if (category) {
+    document.getElementById("article-category").textContent = category;
+}
+
 if (content) {
     document.getElementById("article-content").textContent = content;
 }
@@ -90,7 +96,8 @@ if (image) {
     document.getElementById("article-image").src = image;
 } else {
     document.getElementById("article-image").style.display = "none";
-}
-</script>
+  }
+  </script>
+
 </body>
 </html>
